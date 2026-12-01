@@ -1,0 +1,14 @@
+{
+  "name": "melova-rea-film-series",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MELOVA RÉA Film & Series — application web et moteur de production Cloudflare",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check worker/index.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
